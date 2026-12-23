@@ -33,6 +33,7 @@
 - Middleware handles authentication and validation.
 - Business logic is not yet consistently separated into services.
 
+
 ## 5. Day 1 Test Results
 - [x] Home page loads (`GET /` works)
 - [x] Listings are displayed (`GET /listings` and category filters work)
@@ -45,17 +46,3 @@
 - [ ] Image upload works (Not tested — blocked by listing creation failure)
 - [x] Reviews work (`POST` and `DELETE` review routes work)
 - [ ] Unauthorized listing modifications are blocked (Not tested — blocked by listing creation failure)
-
-## 6. Tomorrow's Priorities
-- Fix startup scripts (`package.json` pointing to `app.js`).
-- Fix geocoding API request (`User-Agent` header / error handling) so listing creation works.
-- Improve database connection handling.
-- Fix controller and middleware bugs.
-- Harden authentication and authorization (and remove sensitive console logs).
-- Establish consistent error handling.
-
-## 7. Baseline
-- Application starts locally: Yes (`node app.js` on port 3000)
-- MongoDB connection: Connected
-- Main workflows tested: Completed (6/11 working; listing creation fails on geocoding)
-- Baseline Git commit: 2dbe14b
