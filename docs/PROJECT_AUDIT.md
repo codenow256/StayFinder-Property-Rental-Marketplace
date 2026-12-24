@@ -61,3 +61,5 @@
 - MongoDB connection: Connected
 - Main workflows tested: Completed (6/11 working; listing creation fails on geocoding)
 - Baseline Git commit: 2dbe14b
+
+Planned on making the product reliable 
