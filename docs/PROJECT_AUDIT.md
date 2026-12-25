@@ -62,4 +62,4 @@
 - Main workflows tested: Completed (6/11 working; listing creation fails on geocoding)
 - Baseline Git commit: 2dbe14b
 
-Planned on making the product reliable 
+Decided the final objective and aims for the project ad shipping to manager vijyashree A 
